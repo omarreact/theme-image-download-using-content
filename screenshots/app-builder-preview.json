@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "PINCODE IT",
+      "hasCanvas": false,
+      "bodyTextLen": 660,
+      "bodyTextHash": "4ceaf6ac2551e5b90a8f97456899d99f40d40883352b917fd56073bebaaa3b94",
+      "bodyTextPrefix": "DESIGN · ENGINEERING · SUPPORT PINCODE IT Coding made simple. Fi",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "PINCODE IT",
+      "hasCanvas": false,
+      "bodyTextLen": 606,
+      "bodyTextHash": "7204d237096fa9f611b630493109770950271db5c7376073fa7e6e6a05474cff",
+      "bodyTextPrefix": "DESIGN · ENGINEERING · SUPPORT PINCODE IT 01 / VISUAL DESK Find ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
